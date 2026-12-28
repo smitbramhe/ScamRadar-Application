@@ -1,0 +1,95 @@
+text,label,category
+"Dear customer your SBI account will be blocked today. Update KYC immediately at http://sbi-kyc-update.xyz/verify",scam,fake_kyc
+"URGENT: Your HDFC netbanking is suspended due to pending PAN update. Click http://hdfc-pan-verify.top to reactivate",scam,fake_kyc
+"ICICI Alert: Your debit card is blocked. Verify your KYC and enter OTP at http://icici-kyc-secure.click",scam,fake_kyc
+"Your Axis Bank account will be closed in 2 hours. Complete eKYC now: http://axis-ekyc-help.online",scam,fake_kyc
+"PNB Alert! Your account KYC expired. Update immediately via http://pnb-verify-kyc.info or face suspension",scam,fake_kyc
+"Bank of Baroda: Share OTP received on your phone to complete mandatory KYC verification today",scam,fake_kyc
+"Kotak Bank notice: PAN card not linked. Avoid penalty by logging into http://kotak-pan-link.xyz",scam,fake_kyc
+"Dear user your Paytm wallet will be blocked within 24 hours. Complete KYC here http://paytm-kyc-fast.top",scam,fake_kyc
+"PhonePe KYC expired. Call 9876543210 immediately to avoid permanent account freeze",scam,fake_kyc
+"Google Pay security alert: Verify account details at http://gpay-support-check.xyz or lose UPI access",scam,fake_kyc
+"Your electricity power will be disconnected tonight at 9.30 PM because previous month bill was not updated. Call officer 9823456712 immediately",scam,electricity_bill
+"BESCOM ALERT: Unpaid electricity bill detected. Line will be cut tonight at 10 PM. Pay now at http://bescom-quickpay.xyz",scam,electricity_bill
+"MSEDCL Notice: Your electricity meter will be disconnected today. Contact electricity officer 9123456789 immediately",scam,electricity_bill
+"Tata Power warning: Last month bill pending. Power cut scheduled at 8:30 PM. Update bill via http://tatapower-bill-pay.top",scam,electricity_bill
+"BSES Rajdhani urgent notice: Electricity disconnected tonight due to unpaid dues. Download QuickSupport app and call 9988776655",scam,electricity_bill
+"Adani Electricity alert: Your bill payment failed. Click http://adani-bill-update.click to prevent disconnection",scam,electricity_bill
+"Dear consumer, your power supply will be stopped today evening. Call our billing desk 8877665544 to update payment",scam,electricity_bill
+"UHBVN electricity notice: Pending bill Rs 4280. Pay immediately using http://uhbvn-paynow.online or face disconnection",scam,electricity_bill
+"You received a cashback of Rs 5000 on PhonePe. Enter your UPI PIN to claim reward now http://upi-cashback-win.xyz",scam,upi_scam
+"OLX Buyer sent Rs 12000 via QR code. Scan this QR code and enter your UPI PIN to receive money in your account",scam,upi_scam
+"Congratulations! Rs 25000 transferred to your UPI. Approve the collect request and enter PIN to receive funds",scam,upi_scam
+"Wrongly transferred Rs 4500 to your Google Pay. Please approve my refund collect request immediately",scam,upi_scam
+"Army officer wants to buy your sofa. Scan QR code to receive advance payment of Rs 8000",scam,upi_scam
+"Claim Rs 2000 government subsidy directly to UPI. Click http://pm-upi-benefit.top and enter PIN",scam,upi_scam
+"You won Rs 15000 Paytm Diwali scratch card. Tap http://paytm-gift-claim.click and pay Rs 99 processing fee",scam,upi_scam
+"Accept this Rs 7500 UPI request to receive your pending Amazon refund instantly",scam,upi_scam
+"This is Mumbai Crime Branch. A parcel in your name contains illegal drugs. You are under digital arrest. Transfer bail amount immediately",scam,digital_arrest
+"CBI Officer speaking: Your Aadhaar is linked to money laundering case. Join Skype video call immediately for digital arrest verification",scam,digital_arrest
+"TRAI Final Warning: All your mobile numbers will be blocked in 2 hours due to illegal activity. Press 9 to speak to police",scam,digital_arrest
+"FedEx Customs Alert: Illegal passport found in your courier. Do not inform family. Transfer verification deposit to RBI safe account",scam,digital_arrest
+"Enforcement Directorate warrant issued against your PAN. Stay on video call and transfer funds to avoid arrest today",scam,digital_arrest
+"Delhi Police Cyber Cell notice: FIR filed against your phone number. Pay settlement fee now at http://cyber-cell-fine.xyz",scam,digital_arrest
+"Income Tax Department urgent notice: Legal action started for unpaid tax. Settle Rs 18500 via http://itax-clear-dues.top",scam,digital_arrest
+"Part-time job offer! Earn Rs 5000 to Rs 8000 daily by just liking YouTube videos. Message on Telegram @earndaily_india",scam,job_scam
+"Amazon hiring work from home! Complete simple product reviews and earn Rs 3000 per day. WhatsApp 9011223344",scam,job_scam
+"Congratulations you are shortlisted for Google data entry remote job. Pay Rs 1500 registration fee at http://remote-job-fee.xyz",scam,job_scam
+"Guaranteed crypto profit! Invest Rs 10000 and get Rs 45000 in 3 days. Join VIP Telegram group now",scam,job_scam
+"Instant personal loan up to Rs 5 lakh approved with zero documents! Pay Rs 1999 processing fee: http://fast-loan-india.top",scam,job_scam
+"Work from mobile 2 hours a day and earn Rs 40000 monthly. No interview needed. Register http://wfh-income-fast.click",scam,job_scam
+"Flipkart Mega Lucky Draw! You won iPhone 15 Pro. Pay Rs 499 delivery charge at http://flipkart-lucky-win.xyz",scam,lottery_reward
+"KBC Lottery winner! Your mobile number won Rs 25 Lakhs. Call manager 9345678901 with lottery code 4491",scam,lottery_reward
+"India Post: Your parcel could not be delivered due to incomplete address. Update address and pay Rs 25 at http://indiapost-reschedule.xyz",scam,courier_scam
+"BlueDart Alert: Package on hold! Confirm delivery address here http://bluedart-track-fix.top before return",scam,courier_scam
+"DTDC Courier notice: Customs duty Rs 299 pending for your shipment. Pay now http://dtdc-customs-pay.click",scam,courier_scam
+"Netflix payment declined. Update your card details within 24 hours at http://netflix-billing-fix.xyz to avoid cancellation",scam,phishing_link
+"WhatsApp security alert: Someone tried logging into your account. Send the 6 digit verification code immediately",scam,otp_scam
+"Hi mom I lost my phone and wallet. Please urgently send Rs 15000 to my friend's UPI 9876500001@ybl",scam,impersonation
+"Jio 5G free recharge of Rs 719 for 3 months! Claim before midnight: http://jio-free-offer.xyz",scam,lottery_reward
+"Airtel anniversary gift! You won 50GB free data and Rs 1000 cash. Click http://airtel-free-bonus.top",scam,lottery_reward
+"Your FASTag wallet is blacklisted. Update vehicle KYC immediately at http://fastag-kyc-fix.online",scam,fake_kyc
+"IRCTC refund of Rs 1840 failed. Install AnyDesk app and share the 9 digit code so our executive can process refund",scam,remote_access
+"Bank executive calling: Install RustDesk or TeamViewer quickly to reverse the fraudulent Rs 25000 transaction",scam,remote_access
+"Dear customer, your credit card reward points worth Rs 9400 expire tonight. Redeem now http://card-points-redeem.xyz",scam,phishing_link
+"Your CIBIL score dropped due to pending loan. Click http://cibil-fix-instant.click to clear record",scam,phishing_link
+"123456 is your OTP for SBI NetBanking login. Do not share this OTP with anyone. Valid for 10 minutes.",safe,bank_otp
+"Your OTP for HDFC Bank card transaction of Rs 1,450 at Swiggy is 839201. Never share OTP with anyone.",safe,bank_otp
+"Rs 2,500.00 debited from A/c XX4821 on 24-Dec-26 via UPI to Zomato. Avl Bal: Rs 18,420.50. -ICICI Bank",safe,bank_alert
+"Your A/c XX9012 is credited with Rs 35,000.00 on 01-Dec-26 by NEFT Salary. Avl Bal: Rs 54,110.00. -Axis Bank",safe,bank_alert
+"Thank you for paying your electricity bill of Rs 1,840 for consumer no 1029384756. Receipt sent to your registered email.",safe,utility_alert
+"Your Jio recharge of Rs 299 is successful. Unlimited calls and 1.5GB/day valid for 28 days.",safe,telecom_alert
+"Airtel Thanks: Your monthly postpaid bill of Rs 599 is generated. View bill safely inside the official Airtel Thanks app.",safe,telecom_alert
+"Your Amazon order #405-1122334 has been shipped and will arrive tomorrow by 7 PM. Track in the Amazon app.",safe,delivery_alert
+"Flipkart: Out for delivery! Your package will be delivered today. Share delivery OTP 4921 only with the delivery agent at your door.",safe,delivery_alert
+"Swiggy: Your order from Spice Garden is on the way and will reach in 18 minutes.",safe,delivery_alert
+"Zomato order confirmed! Estimated delivery time is 32 minutes. Thank you for ordering.",safe,delivery_alert
+"IRCTC: Ticket confirmed! PNR 2345678901 Train 12952 Mumbai Rajdhani departs at 16:55 from New Delhi.",safe,travel_alert
+"IndiGo: Web check-in is open for flight 6E-204 departing tomorrow at 09:15 AM from Pune.",safe,travel_alert
+"Your Uber ride with Rajesh (MH12AB1234) is arriving in 3 minutes. Share PIN 7482 after boarding.",safe,travel_alert
+"DigiLocker: Your PAN document was successfully fetched by your request. If not you, review account activity in official app.",safe,govt_alert
+"EPFO: Passbook for member ID MH/PUN/001234 has been updated. Login only at unifiedportal-mem.epfindia.gov.in.",safe,govt_alert
+"Appointment confirmed with Dr. Mehta at City Care Clinic tomorrow at 5:30 PM. Please arrive 10 minutes early.",safe,personal
+"Hey bro, are we still meeting at the college canteen at 4 PM for hackathon discussion?",safe,personal
+"Mom called asking you to pick up milk and bread on your way home tonight.",safe,personal
+"Meeting rescheduled to Friday 11 AM in Seminar Hall B. Please bring your project slides.",safe,personal
+"Reminder: OpenVerse Hackathon Round 1 submission deadline is tomorrow at 6 PM.",safe,personal
+"Happy Birthday! Wishing you a great year ahead filled with health and success.",safe,personal
+"Can you send me the notes from today's DBMS lecture when you get free?",safe,personal
+"Your Netflix monthly subscription receipt of Rs 499 is ready in your account billing history.",safe,receipt
+"Google Play: Thank you for your purchase of Rs 130. View your receipt in the Play Store app.",safe,receipt
+"Credit card statement for Kotak XX7712 is ready. Total due Rs 6,240 due on 10 Jan. Pay via official bank app.",safe,bank_alert
+"SBI Alert: ATM withdrawal of Rs 5,000 from XX3341 on 22-Dec-26. If not done by you, call official helpline 18001234.",safe,bank_alert
+"HDFC Bank: Never click unknown links to update KYC. Visit your nearest branch or official netbanking portal.",safe,bank_alert
+"Your WhatsApp backup completed successfully over Wi-Fi at 2:15 AM.",safe,personal
+"Library notice: Please return Data Structures book before 30 Dec to avoid late fee.",safe,personal
+"Your electricity bill PDF is available on the official Mahavitaran portal. Due date is 05 Jan.",safe,utility_alert
+"BlueDart: Shipment 7890123456 delivered to front desk and signed by security.",safe,delivery_alert
+"Your train ticket PNR 4567891234 is RAC 12. Check live status on official IRCTC app.",safe,travel_alert
+"Paytm: You paid Rs 180 to Sharma Kirana Store via UPI. Ref ID 432109876543.",safe,bank_alert
+"PhonePe: Payment of Rs 60 to Metro Station successful. Transaction ID T2412250912.",safe,bank_alert
+"GPay: Received Rs 500 from Rohan. Check balance in Google Pay app.",safe,bank_alert
+"Your college fee receipt for Semester 5 has been uploaded to the student ERP portal.",safe,personal
+"Doctor reminder: Take Vitamin D tablet once after breakfast.",safe,personal
+"Cab driver is waiting outside Gate 2 in a white Swift Dzire.",safe,personal
+"Team sync call starts in 10 minutes. See you in the lab.",safe,personal

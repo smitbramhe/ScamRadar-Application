@@ -1,0 +1,31 @@
+{
+  "accuracy": 98.5,
+  "train_samples": 4534,
+  "test_samples": 1134,
+  "total_samples": 5668,
+  "uci_real_samples": 5574,
+  "indian_curated_samples": 94,
+  "dataset_source": "UCI SMS Spam Collection (public benchmark) + curated Indian scam/bank examples",
+  "scam_precision": 96.7,
+  "scam_recall": 92.5,
+  "scam_f1": 94.6,
+  "false_positive_rate": 0.51,
+  "safe_precision": 98.8,
+  "safe_recall": 99.5,
+  "confusion_matrix": {
+    "labels": [
+      "safe",
+      "scam"
+    ],
+    "matrix": [
+      [
+        969,
+        5
+      ],
+      [
+        12,
+        148
+      ]
+    ]
+  }
+}

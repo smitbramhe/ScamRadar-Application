@@ -1,0 +1,110 @@
+[
+  {
+    "message": "Your electricity power will be disconnected tonight at 9.30 PM because previous month bill was not updated. Call officer 9823456712 immediately.",
+    "url": "http://bescom-quickpay.xyz",
+    "channel": "SMS",
+    "region": "Pune, Maharashtra",
+    "category": "electricity_bill",
+    "risk_level": "high",
+    "risk_score": 91
+  },
+  {
+    "message": "MSEDCL Notice: Your electricity meter will be cut tonight at 9:30 PM. Previous month bill pending. Contact billing officer 9823456712.",
+    "url": "http://msedcl-bill-pay.top",
+    "channel": "SMS",
+    "region": "Mumbai, Maharashtra",
+    "category": "electricity_bill",
+    "risk_level": "high",
+    "risk_score": 89
+  },
+  {
+    "message": "Urgent electricity bill alert! Power supply will be disconnected today at 10 PM due to unpaid bill. Update now at http://power-bill-verify.xyz",
+    "url": "http://power-bill-verify.xyz",
+    "channel": "WhatsApp",
+    "region": "Nagpur, Maharashtra",
+    "category": "electricity_bill",
+    "risk_level": "high",
+    "risk_score": 88
+  },
+  {
+    "message": "BSES alert: Electricity disconnected tonight at 9:45 PM as last month payment not updated. Call 9123456789.",
+    "url": "http://bses-quickupdate.click",
+    "channel": "SMS",
+    "region": "New Delhi",
+    "category": "electricity_bill",
+    "risk_level": "high",
+    "risk_score": 87
+  },
+  {
+    "message": "Dear customer your SBI account will be blocked today. Update KYC immediately at http://sbi-kyc-update.xyz/verify",
+    "url": "http://sbi-kyc-update.xyz/verify",
+    "channel": "SMS",
+    "region": "Bengaluru, Karnataka",
+    "category": "fake_kyc",
+    "risk_level": "high",
+    "risk_score": 94
+  },
+  {
+    "message": "URGENT SBI Alert: Your YONO account is suspended due to pending PAN KYC. Verify within 2 hours at http://sbi-yono-kyc.top",
+    "url": "http://sbi-yono-kyc.top",
+    "channel": "SMS",
+    "region": "Hyderabad, Telangana",
+    "category": "fake_kyc",
+    "risk_level": "high",
+    "risk_score": 92
+  },
+  {
+    "message": "HDFC Bank notice: Account will be blocked today unless PAN KYC is updated. Click http://hdfc-pan-verify.top",
+    "url": "http://hdfc-pan-verify.top",
+    "channel": "WhatsApp",
+    "region": "Ahmedabad, Gujarat",
+    "category": "fake_kyc",
+    "risk_level": "high",
+    "risk_score": 90
+  },
+  {
+    "message": "This is Mumbai Crime Branch. A parcel in your name contains illegal drugs. You are under digital arrest. Stay on video call and transfer bail amount.",
+    "url": "",
+    "channel": "Call / WhatsApp",
+    "region": "Jaipur, Rajasthan",
+    "category": "digital_arrest",
+    "risk_level": "high",
+    "risk_score": 95
+  },
+  {
+    "message": "TRAI Final Warning: Your mobile numbers will be blocked in 2 hours due to illegal activity linked to Aadhaar. Join Crime Branch video call now.",
+    "url": "http://cyber-cell-fine.xyz",
+    "channel": "Call / WhatsApp",
+    "region": "Chennai, Tamil Nadu",
+    "category": "digital_arrest",
+    "risk_level": "high",
+    "risk_score": 93
+  },
+  {
+    "message": "Congratulations! You received Rs 5000 cashback on PhonePe. Enter your UPI PIN to claim reward at http://upi-cashback-win.xyz",
+    "url": "http://upi-cashback-win.xyz",
+    "channel": "WhatsApp",
+    "region": "Indore, Madhya Pradesh",
+    "category": "upi_scam",
+    "risk_level": "high",
+    "risk_score": 86
+  },
+  {
+    "message": "OLX buyer sent Rs 12000 via PhonePe QR code. Scan QR and enter your UPI PIN to receive money immediately.",
+    "url": "",
+    "channel": "WhatsApp",
+    "region": "Surat, Gujarat",
+    "category": "upi_scam",
+    "risk_level": "high",
+    "risk_score": 84
+  },
+  {
+    "message": "Part-time job offer! Earn Rs 5000 daily by liking YouTube videos. Contact Telegram @earndaily_india now.",
+    "url": "http://wfh-income-fast.click",
+    "channel": "Telegram / SMS",
+    "region": "Kolkata, West Bengal",
+    "category": "job_scam",
+    "risk_level": "suspicious",
+    "risk_score": 76
+  }
+]
