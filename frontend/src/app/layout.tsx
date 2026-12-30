@@ -22,7 +22,7 @@ export default function RootLayout({
           {children}
         </main>
         <footer className="no-print border-t border-slate-800/70 py-5 text-center text-xs text-slate-500">
-          ScamRadar • OpenVerse Hackathon Prototype • Always verify alerts with official bank apps or call{" "}
+          ScamRadar • Verify alerts directly with official bank apps or call{" "}
           <span className="font-semibold text-slate-300">1930</span> / visit{" "}
           <span className="font-semibold text-slate-300">cybercrime.gov.in</span>
         </footer>

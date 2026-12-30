@@ -51,7 +51,11 @@ def detect_scam_waves(
 ) -> List[Dict[str, Any]]:
     """Group related scam complaints using Scam DNA: text similarity + category + private indicator hashes."""
     now = datetime.now(timezone.utc)
-    risky = [r for r in reports if r.get("risk_level") in ("high", "suspicious")]
+    risky = [
+        r for r in reports
+        if r.get("risk_level") in ("high", "suspicious")
+        and (r.get("category") not in ("general", "", None) or r.get("domain") or r.get("phone_numbers"))
+    ]
     if category_filter and category_filter != "all":
         risky = [r for r in risky if r.get("category") == category_filter]
     if days_filter and days_filter > 0:
@@ -124,7 +128,7 @@ def detect_scam_waves(
         waves.append(
             {
                 "wave_id": f"WAVE-{len(waves) + 1:02d}",
-                "title": CATEGORY_LABELS.get(main_cat, "Suspected Scam Wave"),
+                "title": CATEGORY_LABELS.get(main_cat, "Suspected Scam Wave") if main_cat != "general" else "Suspicious Link / Pattern",
                 "category": main_cat,
                 "report_count": len(members),
                 "avg_risk_score": avg_score,

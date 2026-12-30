@@ -179,25 +179,22 @@ export default function ScamRadarChat() {
 
   return (
     <div className="no-print fixed bottom-5 right-5 z-50">
-      {/* Floating 3D Chatbot Button */}
+      {/* Floating 3D Chatbot Button (compact so it never crowds content) */}
       {!open && (
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="group flex items-center gap-2.5 rounded-full border border-cyan-400/50 bg-[#091020]/95 p-1.5 pr-4 text-sm font-semibold text-white shadow-[0_0_28px_rgba(6,182,212,0.45)] backdrop-blur-md transition hover:scale-105 hover:border-cyan-300"
+          className="group flex items-center gap-2 rounded-full border border-cyan-400/50 bg-[#091020]/95 p-1 pr-3 text-sm font-semibold text-white shadow-[0_0_24px_rgba(6,182,212,0.4)] backdrop-blur-md transition hover:scale-105 hover:border-cyan-300"
           aria-label="Open ScamRadar AI Assistant"
         >
-          <div className="relative h-12 w-12 overflow-hidden rounded-full border border-cyan-400/60 bg-[#091020] shadow-[0_0_18px_rgba(34,211,238,0.45)]">
+          <div className="relative h-10 w-10 overflow-hidden rounded-full border border-cyan-400/60 bg-[#091020]">
             <img
               src="/scamradar-ai-3d.jpg"
-              alt="ScamRadar AI 3D Icon"
+              alt="ScamRadar AI"
               className="h-full w-full object-cover transition duration-300 group-hover:scale-110"
             />
           </div>
-          <div className="text-left leading-tight">
-            <div className="text-xs font-bold text-white">Ask ScamRadar AI</div>
-            <div className="text-[10px] font-medium text-cyan-300">English • Hindi • Hinglish</div>
-          </div>
+          <span className="text-xs font-bold text-white">Ask AI</span>
         </button>
       )}
 

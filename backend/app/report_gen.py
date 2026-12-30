@@ -302,7 +302,6 @@ Return STRICT JSON ONLY with exactly these 3 string keys:
 2. "cybercrime_summary": Direct, formal complaint summary in English (no meta labels) covering date, category, link, server details (if any), amount lost, what happened, and requested action.
 3. "family_warning_card": Short, WhatsApp-ready alert card strictly in {facts['language']} (use authentic script for {facts['language']}; for Hinglish use Hindi written in English letters). If the link is safe, state clearly that it is safe and remind family to stay cautious with OTPs/PINs."""
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -312,27 +311,29 @@ Return STRICT JSON ONLY with exactly these 3 string keys:
         },
     }
 
-    try:
-        async with httpx.AsyncClient(timeout=20.0) as client:
-            resp = await client.post(url, json=payload)
-        if resp.status_code == 200:
-            parts = resp.json()["candidates"][0]["content"].get("parts") or []
-            raw = "".join(p.get("text", "") for p in parts).strip()
-            if raw.startswith("```"):
-                raw = raw.strip("`").removeprefix("json").strip()
-            parsed = json.loads(raw)
-            if all(k in parsed and str(parsed[k]).strip() for k in ("easy_scam_text", "cybercrime_summary", "family_warning_card")):
-                return {
-                    "easy_scam_text": str(parsed["easy_scam_text"]).strip(),
-                    "cybercrime_summary": str(parsed["cybercrime_summary"]).strip(),
-                    "family_warning_card": str(parsed["family_warning_card"]).strip(),
-                    "verified_category": facts["category"],
-                    "verified_risk_score": facts["risk_score"],
-                    "verified_url": facts["url"],
-                    "verified_server_info": facts["server_info"],
-                    "source": "gemini",
-                }
-    except Exception:
-        pass
+    async with httpx.AsyncClient(timeout=15.0) as client:
+        for model in ("gemini-flash-lite-latest", "gemini-3.1-flash-lite", "gemini-3-flash-preview"):
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            try:
+                resp = await client.post(url, json=payload)
+                if resp.status_code == 200:
+                    parts = resp.json()["candidates"][0]["content"].get("parts") or []
+                    raw = "".join(p.get("text", "") for p in parts).strip()
+                    if raw.startswith("```"):
+                        raw = raw.strip("`").removeprefix("json").strip()
+                    parsed = json.loads(raw)
+                    if all(k in parsed and str(parsed[k]).strip() for k in ("easy_scam_text", "cybercrime_summary", "family_warning_card")):
+                        return {
+                            "easy_scam_text": str(parsed["easy_scam_text"]).strip(),
+                            "cybercrime_summary": str(parsed["cybercrime_summary"]).strip(),
+                            "family_warning_card": str(parsed["family_warning_card"]).strip(),
+                            "verified_category": facts["category"],
+                            "verified_risk_score": facts["risk_score"],
+                            "verified_url": facts["url"],
+                            "verified_server_info": facts["server_info"],
+                            "source": "gemini",
+                        }
+            except Exception:
+                continue
 
     return _fallback_generate(facts)
