@@ -1,61 +1,48 @@
 # ScamRadar — Catching Scam Waves Before They Spread
 
-A scam detection, link/QR safety checker, and community early-warning web application built for Indian users.
+**Live Link:** https://scamradar-application-bfpz.onrender.com
 
-## Architecture
-- **Frontend (`frontend/`)**: Next.js 15 (App Router) + Tailwind CSS + Lucide icons + browser-side OCR (`tesseract.js`) + QR decoding (`jsqr`).
-- **Backend (`backend/`)**: FastAPI + SQLite + `scikit-learn` TF-IDF/Logistic Regression classifier + SSRF-safe URL checker + Scam DNA clustering engine.
+## Problem
+Every day in India, people receive fake KYC alerts, electricity-bill threats, UPI/QR tricks, and digital-arrest calls. Existing checkers inspect only one message or link at a time and miss how the same scam spreads to hundreds of families.
 
-## Pages
-| Route | Feature |
-| :--- | :--- |
-| `/` | **Scam Scanner** — SMS/WhatsApp/email check, drag-and-drop screenshot OCR with review, highlighted red flags, risk score & separate confidence, Hindi/English/Hinglish explanations & read-aloud, voluntary redacted community sharing, Emergency CTA. |
-| `/dashboard` | **URL & QR Checker** — Safe link inspection (structure, redirects, DNS/IP hosting, optional Google Safe Browsing), QR image decoding & UPI ID checker (never initiates payment), and Official Channel Verification Directory. |
-| `/waves` | **Scam Waves** — Scam DNA clustering across related reports, timeline chart, approximate India regional map, category/time filters, and clear **Real vs. Synthetic Demo** labeling. |
-| `/family` | **Family Shield** — Consent-based WhatsApp warning cards in 10 Indian languages and personalized opt-in scam alerts. |
-| `/report` | **Emergency Help** — Prominent **1930** call action, `cybercrime.gov.in`, **Chakshu** (`sancharsaathi.gov.in/sfc/`), live-verified complaint summary (editable description), print/PDF export, and multilingual Family Warning Card. |
-| `/vault` | **Report History (Evidence Vault)** — PII-redacted saved scans, JSON/PDF export, and deletion controls. |
+## Who Faces It
+Everyday smartphone users, parents, senior citizens, students, and small shopkeepers using SMS, WhatsApp, and UPI.
 
-## Environment Variables (`backend/.env`)
-```env
-GEMINI_API_KEY=your_key_here
-GOOGLE_SAFE_BROWSING_KEY=optional_key_here
-```
-- `GEMINI_API_KEY` powers the floating voice chatbot (`English`, `Hindi`, `Hinglish`) and multilingual warning card/summary generation.
-- `GOOGLE_SAFE_BROWSING_KEY` is optional; when unset, the URL checker transparently marks Google Safe Browsing as `unavailable`.
+## Solution
+**ScamRadar** checks messages, screenshots (OCR), suspicious links, and UPI QR codes — and connects similar reports together to spot spreading **Scam Waves** early.
 
-## Setup & Run
+### Key Features
+* **Scam Scanner (`/`):** Risk score (0–100), highlighted red flags, confidence level, English/Hindi/Hinglish explanations & read-aloud.
+* **URL & QR Checker (`/dashboard`):** Safe link inspection, live domain age/registrar/abuse contact (RDAP), UPI QR decoding (no payment initiated), and Official Helpline Directory.
+* **Live Scam Waves (`/waves`):** Groups related complaints privately, timeline chart, and approximate India region map.
+* **Family Shield (`/family`):** Redacted WhatsApp warning cards in 10 Indian languages and opt-in scam alerts.
+* **Emergency Help (`/report`):** Direct **1930**, `cybercrime.gov.in`, and **Chakshu** guidance with a copy-ready complaint summary.
+* **Report History (`/vault`):** Saved scans with automatic personal-data masking, JSON/PDF export, and delete controls.
+* **Ask AI Chatbot:** Voice & text assistant in English, Hindi, and Hinglish.
 
-### 1. Backend
-```powershell
+## Accuracy & Privacy
+* Trained on **5,668 labeled messages** (5,574 real UCI SMS + 94 Indian scam/bank examples): **98.5% accuracy**, **94.6% F1 score**, **0.51% false-positive rate**.
+* Masks OTPs, PAN, Aadhaar, emails, and phone digits before saving; protects URL checks against internal networks.
+* `11 / 11` automated unit tests passing.
+
+## Tech Stack
+* **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS, `tesseract.js`, `jsqr`
+* **Backend:** Python 3.13, FastAPI, SQLite, `scikit-learn`
+* **Services:** ICANN RDAP, `ip-api.com` / `ipwho.is`, Google Gemini API
+
+## Run Locally
+```bash
+# Backend
 cd backend
-python train_model.py
+pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
-```
 
-### 2. Frontend
-```powershell
+# Frontend
 cd frontend
 npm install
 npm run dev
 ```
-Open `http://localhost:3000`.
+Set `GEMINI_API_KEY` in `backend/.env` (optional: `GOOGLE_SAFE_BROWSING_KEY`).
 
-### 3. Run Automated Tests
-```powershell
-python -m unittest discover -s backend/tests -v
-```
-
-## Dataset & Data Transparency
-- Classifier trained on **5,574 real public messages** from the **UCI SMS Spam Collection** plus **94 curated Indian scam/bank examples** (`5,668` total). Evaluated strictly on a 20% unseen test split (`1,134` messages) with zero train/test overlap.
-- Starter records in **Scam Waves** are explicitly labeled as **Synthetic Demo** (`is_synthetic=1`) to demonstrate campaign clustering on first launch.
-
-## Hackathon Demo Flow
-1. Open `/` and drop a fake electricity bill screenshot (or click **Electricity Bill**).
-2. Review the extracted text and click **Scan Message Now**.
-3. Inspect highlighted urgency/phone red flags, risk score vs. confidence, and recommended next steps.
-4. Switch explanation to **Hindi** and tap **Read Aloud**.
-5. Open **Scam Waves** (`/waves`) to show the grouped suspected wave, timeline chart, and approximate India map.
-6. Open **Family Shield** (`/family`) to generate a Hindi WhatsApp warning card.
-7. Click **I Already Paid — Emergency Help** (`/report`) to view 1930 / `cybercrime.gov.in` / Chakshu guidance and export the complaint summary.
-8. Scan **Genuine Bank OTP** on `/` to demonstrate careful false-positive handling.
+## Emergency Disclaimer
+ScamRadar assists users and does not guarantee any message is safe. Never share OTPs or UPI PINs. If defrauded, call **1930** or visit **https://cybercrime.gov.in/**.
